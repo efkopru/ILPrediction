@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Reuse only with credit. If you use any part of this work, give the reference below. LICENSE.md has the rules."
+title: "A Comparative Analysis of Income Level Prediction"
+type: software
+abstract: >-
+  An R script and a presentation that compare logistic regression, a decision tree, a random forest
+  and a linear SVM on census income data.
+authors:
+  - family-names: "Kopru"
+    given-names: "Esad"
+    website: "https://www.ekopru.com/"
+date-released: 2021-05-09
+url: "https://github.com/efkopru/ILPrediction"
+repository-code: "https://github.com/efkopru/ILPrediction"
+license-url: "https://github.com/efkopru/ILPrediction/blob/master/LICENSE.md"

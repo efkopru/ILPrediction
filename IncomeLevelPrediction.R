@@ -1,3 +1,4 @@
+# Copyright 2021 Esad Kopru, https://github.com/efkopru/ILPrediction. Reuse only with credit: see LICENSE.md.
 # Author: Esad Kopru
 # Comparative analysis of Income level prediction
 
